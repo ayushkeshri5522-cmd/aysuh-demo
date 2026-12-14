@@ -1,2 +1,2 @@
-# aysuh-demo
-This is my first repository.
+# ayush-demo
+This is my first Git repository.
